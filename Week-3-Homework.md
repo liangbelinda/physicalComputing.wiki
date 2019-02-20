@@ -7,7 +7,8 @@ Materials needed: wooden panel, LED pins, LED strip
 **Sketch:**
 ![](https://github.com/liangbelinda/creativecode/blob/master/week03/horoscope%20clock.jpg)
 
-[Arduino Code](https://github.com/liangbelinda/creativecode/blob/master/week03/tone.ino)
+[Video Documentation](https://youtu.be/aShYHCnJqTI) and
+[Arduino Code](https://github.com/liangbelinda/creativecode/blob/master/week03/tone.ino) for the homework.
 ```cpp
 int potPin = 0;
 int buzzPin = 9;
@@ -85,7 +86,5 @@ void loop() {
   
  }
 ```
-
-
 
 
