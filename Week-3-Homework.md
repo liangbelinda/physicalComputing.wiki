@@ -7,8 +7,8 @@ Materials needed: wooden panel, LED pins, LED strip
 **Sketch:**
 ![](https://github.com/liangbelinda/creativecode/blob/master/week03/horoscope%20clock.jpg)
 
-**Arduino Code:**
 [Arduino Code](https://github.com/liangbelinda/creativecode/blob/master/week03/tone.ino)
+[Video Documentation](https://youtu.be/aShYHCnJqTI)
 
 
 
