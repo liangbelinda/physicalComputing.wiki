@@ -1,6 +1,6 @@
 This is my LED pattern that was inspired by the Knightrider pattern.
 
-How it works: First, one LED blinks, then the remaining LEDs blink. Then, two LED blinks, and the remaining LEDs blink. The pattern continues until all six LED blinks at the same time.
+How it works: First, one LED blinks, then the remaining LEDs blink. Then, two LED blinks, and the remaining LEDs blink. The pattern continues until all six LEDs blink at the same time.
 
 Here is the [video](https://youtu.be/qw_SswbogGc) and some images documenting how it works, the code can be found below.
 ![](https://github.com/liangbelinda/creativecode/blob/master/week02/week02_01.jpg)
