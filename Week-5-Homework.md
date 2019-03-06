@@ -88,3 +88,4 @@ void printValues() {
 
 **Inspiration for my project:**
 ![](https://github.com/liangbelinda/creativecode/blob/master/week05/week05.jpg)
+I purchased these [lights](https://www.amazon.com/gp/product/B01AU6UG70/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) that will be used to outline the constellation. Each light is individually addressable, which makes it possible for me to turn different lights on and off to indicate time. There will also be an option to address the brightness of the lights.
