@@ -85,3 +85,6 @@ void printValues() {
     Serial.println();
 }
 ```
+
+**Inspiration for my project:**
+![](https://github.com/liangbelinda/creativecode/blob/master/week05/week05.jpg)
