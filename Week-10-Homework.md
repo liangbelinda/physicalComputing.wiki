@@ -1,4 +1,4 @@
-![](https://github.com/liangbelinda/creativecode/blob/master/week08/week08.jpg)
+![](https://github.com/liangbelinda/creativecode/blob/master/week10/week10.jpg)
 
 **What is it?**
 I want to create a multiplayer puzzle or game with a button and some LED lights. I feel that whenever people see a button, they have an urge to press it, so this game will examine how people interact with a button without any rules or instructions.
