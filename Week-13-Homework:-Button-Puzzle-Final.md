@@ -1,21 +1,21 @@
 ![](https://github.com/liangbelinda/creativecode/blob/master/week13/button.jpg)
 **What is it?**
 
-It is a puzzle game with a giant button and 4 LED lights. The user can interact with the button by placing their hands over it or pressing the button. In return, there will be sound coming from the buzzer and there will be flashing LED lights.
+It is a puzzle game with a giant button and 4 LED lights. The user can interact with the button by placing their hands over it or by pressing the button. In return, there will be sound coming from the buzzer and flashing LED lights.
 
 **What does it do?**
 
-When the user places their hand over the button, the buzzer will sound and the lights will flash. When the user presses the button, the buzzer will continue to sound and the lights will continue to flash until the puzzle has been solved. If the user presses the button at the wrong time, the buzzer will become increasingly louder.
+When the player places their hand over the button, the buzzer will sound and the lights will flash. When the player presses the button, the buzzer will continue to sound and the lights will continue to flash until the puzzle has been solved. If the player presses the button at the wrong time, the buzzer will become increasingly louder.
 
 **How do you use it?**
 
-This is a puzzle game, so users are free to play around with it to try to solve the puzzle by placing their hands over the button or pressing the button.
+This is a puzzle game, so players are free to play around with it to try to solve the puzzle by placing their hands over the button or pressing the button.
 
 **How does it work?**
 
-There is a motion sensor inside the button. If the motion sensor senses something on top of it, the buzzer will sound and lights will flash, but once the hand or item above the sensor is removed, the buzzer and lights will stop. However, if the user presses the giant button, the buzzer and lights will continue to sound and flash until the puzzle is solved. Once the button is pressed for the first time, if the user presses the button again at the wrong time, then the buzzer will become louder. If the user presses the buzzer at the right time, the buzzer will make a sound to indicate success and the sound and flash will come to an end.
+There is a motion sensor inside the button. If the motion sensor senses something on top of it, the buzzer will sound and lights will flash, but once the hand or item above the sensor is removed, the buzzer and lights will stop. However, if the player presses the giant button, the buzzer and lights will continue to sound and flash until the puzzle is solved. Once the button is pressed for the first time, if the player presses the button again at the wrong time, then the buzzer will become louder. If the player presses the buzzer at the right time, the buzzer will make a sound to indicate success and the sound and flash will come to an end.
 
-SPOILERS: The LED lights are simply there for distractions and do not contribute to the puzzle. The answer to the puzzle is to listen to the buzzer. At random times, the buzzer will make a different "bling" sound, and the user has 3 seconds to press the button to stop the buzzer and lights. After 3 seconds, the user would have to wait for the next "bling" in order to stop the buzzer and lights.
+SPOILERS: The LED lights are simply there for distractions and do not contribute to the puzzle. The answer to the puzzle is to listen to the buzzer. At random times, the buzzer will make a different "bling" sound, and the player has 3 seconds to press the button to stop the buzzer and lights. After 3 seconds, the player would have to wait for the next "bling" in order to stop the buzzer and lights.
 
 **Who is your target audience?**
 
