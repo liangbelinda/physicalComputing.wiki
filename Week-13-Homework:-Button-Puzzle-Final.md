@@ -43,7 +43,7 @@ I created a hole in the middle of the box to put the giant button through. Then 
 ![](https://github.com/liangbelinda/creativecode/blob/master/week13/week13_04.jpg)
 This is how the inside of the box looks like. The button and LED lights will stick out on the top, then the buzzer and battery will connect from the back of the box.
 ![](https://github.com/liangbelinda/creativecode/blob/master/week13/week13_05.jpg)
-After putting everything together, I realized my biggest problem was that the sensor wires could not come out from the bottom of the giant button because I needed to connect the toggle and button light to the bottom. I had to drill two holes on the side of the giant button in order to let the motion sensor wires to connect to the arduino.
+After putting everything together, I realized my biggest problem was that the sensor wires could not come out from the bottom of the giant button because I needed to connect the toggle and button's LED to the bottom. I had to drill two holes on the side of the giant button in order to let the motion sensor wires to connect to the arduino.
 
 Another problem that I encountered was that I wanted to use a 9v battery to power the arduino, but the giant button started to act weird. I thought it was a problem with my wiring, so I spent a lot of time rewiring everything, but then I realized it was a problem with my battery because everything worked fine after I powered it with my laptop. I will look into lipo batteries for future projects.
 
